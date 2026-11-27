@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    // Modern JS output; Node 22 supports ES2022 natively.
+    "target": "ES2022",
+    // ESM with Node-style resolution (matches "type": "module" in package.json).
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    // Strictest sensible checks: catches most mistakes at type-check time.
+    "strict": true,
+    // Indexing arrays/records yields `T | undefined`, forcing explicit handling.
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    // tsx runs the sources directly, so tsc is only used for type checking.
+    "noEmit": true,
+    // Allows `import "./dayNN.ts"` (needed by Node's ESM resolution); valid only with noEmit.
+    "allowImportingTsExtensions": true,
+    "types": ["node"]
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,7 @@
+# Installed dependencies
+node_modules/
+
+# Personal puzzle inputs: AoC asks not to redistribute them.
+# The .gitkeep keeps the (otherwise empty) folder in the repository.
+assets/inputs/*
+!assets/inputs/.gitkeep
